@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the preprint by Yibin Zhong and Yongjin Chen."
+title: "Lebesgue spectrum for actions of Abelian groups"
+authors:
+  - family-names: "Zhong"
+    given-names: "Yibin"
+  - family-names: "Chen"
+    given-names: "Yongjin"
+version: "1.0.0"
+date-released: 2026-12-30
+url: "https://github.com/ChenDuan01/lebesgue-spectrum-abelian-actions"
+preferred-citation:
+  type: unpublished
+  title: "Lebesgue spectrum for actions of Abelian groups"
+  authors:
+    - family-names: "Zhong"
+      given-names: "Yibin"
+    - family-names: "Chen"
+      given-names: "Yongjin"
+  year: 2026
+  notes: "Preprint. Prescribing multiplicity on the entire mean-zero space."
+  url: "https://github.com/ChenDuan01/lebesgue-spectrum-abelian-actions/releases/tag/v1.0.0"
